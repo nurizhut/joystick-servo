@@ -1,0 +1,45 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor/editor state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime logs / temp
+*.log
+.tmp/
+tmp/
+
+# Device / project local scratch
+*.bin
+*.uf2
+
+# Keep project-level config if needed
+# !.env.example
